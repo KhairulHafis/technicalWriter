@@ -1,48 +1,44 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Writing samples, Khairul Hafis</title>
-  <meta name="description" content="Writing samples by Khairul Hafis, technical writer in Singapore." />
-  <link rel="preload" href="../assets/fonts/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="../assets/css/site.css" />
-</head>
+---
+layout: default
+title: Writing samples
+description: Writing samples by Khairul Hafis, technical writer in Singapore.
+---
+<section class="page-hero">
+  <div class="container">
+    <h1>Writing samples</h1>
+    <p class="hero-sub">A how-to guide, a full repository wiki with an API reference, and a UX writing case study. Each one lists who it was written for and how it was made.</p>
+  </div>
+</section>
 
-<body>
-  <main class="page">
-    <header class="masthead row">
-      <div class="main">
-        <p class="backlink"><a href="../">Khairul Hafis, technical writer</a></p>
-        <h1>Writing samples</h1>
-        <p class="role">Each sample notes who it was written for and how it was made.</p>
-      </div>
-    </header>
+<section class="section">
+  <div class="container">
 
-    <article class="entry row">
-      <p class="note">How-to guide</p>
-      <div class="main">
-        <h2 class="title"><a href="xcode-git-guide/">Use Git and GitHub with Xcode</a></h2>
-        <p class="where">For iOS and macOS developers who are new to Git</p>
+    <article class="sample">
+      <a class="sample-cover" href="xcode-git-guide/"><img src="{{ '/assets/img/cover-xcode.webp' | relative_url }}" alt="The first page of the guide Use Git and GitHub with Xcode" /></a>
+      <div>
+        <p class="tag">How-to guide</p>
+        <h2>Use Git and GitHub with Xcode</h2>
         <p>
           Takes a developer from an Xcode project with no version control to a daily commit, push
-          and pull routine, then covers branches, merge conflicts and common errors. Written in
-          Markdown, kept in Git and published with GitHub Pages; the PDF is exported from the same
-          page. Checked against Apple's Xcode documentation and GitHub's documentation.
+          and pull routine, then covers branches, merge conflicts and common errors.
         </p>
-        <p class="links">
-          <a href="xcode-git-guide/">Read the guide</a>
-          <a href="samples/Use_Git_and_GitHub_with_Xcode.pdf">Download the PDF</a>
-          <a href="https://github.com/KhairulHafis/technicalWriter/blob/main/writing/xcode-git-guide.md">View the Markdown source</a>
-        </p>
+        <dl class="details">
+          <dt>Audience</dt><dd>iOS and macOS developers who are new to Git</dd>
+          <dt>Written in</dt><dd>Markdown, kept in Git, published with GitHub Pages; the PDF is exported from the same page</dd>
+          <dt>Checked against</dt><dd>Apple's Xcode documentation and GitHub's documentation</dd>
+        </dl>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="xcode-git-guide/">Read the guide</a>
+          <a class="btn btn-secondary" href="samples/Use_Git_and_GitHub_with_Xcode.pdf">Download the PDF</a>
+        </div>
       </div>
     </article>
 
-    <article class="entry row">
-      <p class="note">Repository wiki</p>
-      <div class="main">
-        <h2 class="title"><a href="https://github.com/KhairulHafis/MynaV/blob/main/docs/MYNAV_WIKI.md">MynaV wiki</a></h2>
-        <p class="where">For developers and investigators using MynaV</p>
+    <article class="sample">
+      <a class="sample-cover" href="https://github.com/KhairulHafis/MynaV/blob/main/docs/MYNAV_WIKI.md"><img src="{{ '/assets/img/cover-mynav.webp' | relative_url }}" alt="The HTTP API reference page of the MynaV wiki" /></a>
+      <div>
+        <p class="tag">Repository wiki</p>
+        <h2>MynaV wiki</h2>
         <p>
           The documentation for MynaV, a missing-person direction-analysis system that my team of
           four built for the TechGo! Hackathon in 2026. I designed and built the full-stack
@@ -54,28 +50,35 @@
           troubleshooting. A check in the build refuses code changes that arrive without a matching
           wiki update, so the documentation stays in step with the code.
         </p>
-        <p class="links">
-          <a href="https://github.com/KhairulHafis/MynaV/blob/main/docs/MYNAV_WIKI.md">Read the wiki</a>
-          <a href="https://github.com/KhairulHafis/MynaV/blob/main/docs/wiki/06-http-api-reference.md">Go to the API reference</a>
-        </p>
+        <dl class="details">
+          <dt>Audience</dt><dd>Developers working on MynaV, and investigators using it</dd>
+          <dt>Written in</dt><dd>Markdown in the project repository on GitHub</dd>
+        </dl>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://github.com/KhairulHafis/MynaV/blob/main/docs/MYNAV_WIKI.md">Read the wiki</a>
+          <a class="btn btn-secondary" href="https://github.com/KhairulHafis/MynaV/blob/main/docs/wiki/06-http-api-reference.md">Go to the API reference</a>
+        </div>
       </div>
     </article>
 
-    <article class="entry row">
-      <p class="note">Case study</p>
-      <div class="main">
-        <h2 class="title"><a href="https://bunch-wild-27595155.figma.site/">TikTok Shop voucher flow</a></h2>
-        <p class="where">Content and UX case study, built in Figma</p>
-        <p>A content and UX case study of the voucher screen and payment flow in TikTok Shop.</p>
-        <p class="links">
-          <a href="https://bunch-wild-27595155.figma.site/">Open the case study</a>
+    <article class="sample">
+      <a class="sample-cover" href="https://bunch-wild-27595155.figma.site/"><img src="{{ '/assets/img/cover-tiktok.webp' | relative_url }}" alt="Title slide of the case study Improving the Voucher Deals Screen" /></a>
+      <div>
+        <p class="tag">UX writing case study</p>
+        <h2>Improving the TikTok Shop voucher "Deals" screen</h2>
+        <p>
+          A content design and UX writing case study of the voucher screen in the TikTok Shop
+          payment flow, presented as an eight-slide deck.
         </p>
+        <dl class="details">
+          <dt>Role</dt><dd>Content designer and UX writer</dd>
+          <dt>Built in</dt><dd>Figma</dd>
+        </dl>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://bunch-wild-27595155.figma.site/">Open the case study</a>
+        </div>
       </div>
     </article>
 
-    <footer class="footer row">
-      <p class="main">Last updated December 2026.</p>
-    </footer>
-  </main>
-</body>
-</html>
+  </div>
+</section>

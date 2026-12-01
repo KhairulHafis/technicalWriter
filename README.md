@@ -8,17 +8,21 @@ Source for the technical writing portfolio of Muhammad Khairul Hafis Bin Hussain
 
 | Path | Contents |
 |---|---|
-| `index.html` | Home page: experience, projects, skills and education |
+| `index.html` | Home page |
 | `writing/index.html` | Writing samples page |
+| `experience/index.html` | Experience and education |
+| `about/index.html` | About, skills and current project |
 | `writing/xcode-git-guide.md` | The guide *Use Git and GitHub with Xcode*, written in Markdown |
 | `writing/samples/` | PDF exports of the writing samples |
-| `_layouts/doc.html` | Page template for Markdown documents |
-| `assets/css/` | Shared styles for every page, plus code highlighting |
+| `_layouts/` | Page templates: `default.html` for every page, `doc.html` for Markdown documents |
+| `_includes/` | The header with navigation and the footer, shared by every page |
+| `assets/css/site.css` | Styles for the whole site |
 | `assets/fonts/` | Literata and Public Sans, hosted with the site (SIL Open Font License) |
+| `assets/img/` | Preview images of each writing sample |
 
 ## How the site is built
 
-GitHub Pages builds the site with Jekyll whenever `main` changes. Plain HTML pages are published as they are. Markdown files with front matter are rendered through `_layouts/doc.html`.
+GitHub Pages builds the site with Jekyll whenever `main` changes. Every page uses `_layouts/default.html`, which adds the shared header and footer. Markdown documents use `_layouts/doc.html`, which adds a contents list built from the page's headings.
 
 To preview the site on your own machine:
 

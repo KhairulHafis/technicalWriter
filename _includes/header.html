@@ -1,0 +1,20 @@
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="wordmark" href="{{ '/' | relative_url }}">Khairul Hafis</a>
+    <nav class="site-nav" aria-label="Main">
+      {% assign nav = "Home|/,Writing|/writing/,Experience|/experience/,About|/about/" | split: "," %}
+      {% for item in nav %}
+        {% assign parts = item | split: "|" %}
+        {% assign label = parts[0] %}
+        {% assign path = parts[1] %}
+        {% if path == "/" %}
+          {% if page.url == "/" or page.url == "/index.html" %}{% assign current = true %}{% else %}{% assign current = false %}{% endif %}
+        {% else %}
+          {% if page.url contains path %}{% assign current = true %}{% else %}{% assign current = false %}{% endif %}
+        {% endif %}
+        <a href="{{ path | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ label }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
