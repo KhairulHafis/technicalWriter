@@ -1,48 +1,30 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>{{ page.title }}, Khairul Hafis</title>
-  <meta name="description" content="{{ page.description | default: site.description }}" />
-  <link rel="preload" href="{{ '/assets/fonts/literata-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}" />
-  <link rel="stylesheet" href="{{ '/assets/css/syntax.css' | relative_url }}" />
-</head>
+---
+layout: default
+---
+<section class="page-hero">
+  <div class="container doc-hero">
+    <p class="crumbs no-print"><a href="{{ '/writing/' | relative_url }}">Writing</a> / {{ page.kind | default: "Guide" }}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.byline %}<p class="hero-sub">{{ page.byline }}</p>{% endif %}
+    {% if page.pdf %}<p class="no-print"><a class="btn btn-secondary" href="{{ page.pdf | relative_url }}">Download the PDF</a></p>{% endif %}
+  </div>
+</section>
 
-<body>
-  <main class="page doc">
-    <header class="masthead row">
-      <div class="main">
-        <p class="backlink no-print"><a href="{{ '/writing/' | relative_url }}">Writing samples</a></p>
-        <h1>{{ page.title }}</h1>
-        {% if page.byline %}<p class="doc-meta">{{ page.byline }}</p>{% endif %}
-        {% if page.pdf %}<p class="links no-print"><a href="{{ page.pdf | relative_url }}">Download the PDF</a></p>{% endif %}
-      </div>
-    </header>
+<div class="container doc-grid">
+  {% assign sections = content | split: '<h2 id="' %}
+  <nav class="doc-toc" aria-label="On this page">
+    <p>On this page</p>
+    <ul>
+      {% for part in sections offset:1 %}
+        {% assign anchor = part | split: '"' | first %}
+        {% assign heading = part | split: '</h2>' | first | split: '">' | last | strip_html %}
+        <li><a href="#{{ anchor }}">{{ heading }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
 
-    <div class="row">
-      {% comment %} Margin contents list, built from the page's h2 headings. {% endcomment %}
-      {% assign sections = content | split: '<h2 id="' %}
-      <nav class="toc-margin" aria-label="Contents">
-        <p>On this page</p>
-        <ul>
-          {% for part in sections offset:1 %}
-            {% assign anchor = part | split: '"' | first %}
-            {% assign heading = part | split: '</h2>' | first | split: '">' | last | strip_html %}
-            <li><a href="#{{ anchor }}">{{ heading }}</a></li>
-          {% endfor %}
-        </ul>
-      </nav>
-
-      <div class="main prose">
-        {{ content }}
-      </div>
-    </div>
-
-    <footer class="footer row">
-      <p class="main">Written by Muhammad Khairul Hafis Bin Hussain. Last updated {{ page.last_updated }}.</p>
-    </footer>
-  </main>
-</body>
-</html>
+  <article class="prose">
+    {{ content }}
+    <p class="doc-signoff">Written by Muhammad Khairul Hafis Bin Hussain. Last updated {{ page.last_updated }}.</p>
+  </article>
+</div>
