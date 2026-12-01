@@ -3,17 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Writing Samples</title>
-  <style>
-    :root { --border:#e6e6e6; --text:#111; --muted:#555; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; margin:0; color:var(--text); line-height:1.6; }
-    .wrap { max-width: 980px; margin: 0 auto; padding: 48px 20px; }
-    .btn { display:inline-block; padding:10px 14px; border:1px solid var(--border); border-radius:12px; color:var(--text); text-decoration:none; background:#fff; }
-    .item { border:1px solid var(--border); border-radius:14px; padding:16px; margin:12px 0; }
-    .meta { color: var(--muted); margin: 6px 0 10px 0; }
-    h1 { margin: 12px 0 10px 0; }
-    h2 { margin: 0 0 6px 0; font-size: 1.2rem; }
-  </style>
+  <title>Writing samples | Khairul Hafis</title>
+  <meta name="description" content="Writing samples by Khairul Hafis, technical writer in Singapore." />
+  <link rel="stylesheet" href="../assets/css/site.css" />
 </head>
 
 <body>
@@ -22,30 +14,39 @@
 
     <h1>Writing samples</h1>
     <p class="meta">
-      The following samples renders the PDF in the browser.
+      Each sample lists its audience, format and the tools used to write it.
     </p>
 
-    <div class="item">
-      <h2>GitHub for Xcode Quickstart Guide</h2>
-      <p class="meta">
-        Task-based guide that covers repository setup, daily workflow, branching, and troubleshooting.
+    <section class="card">
+      <h2>Use Git and GitHub with Xcode</h2>
+      <p>
+        A task-based guide that takes a developer from an Xcode project with no version control to a
+        daily commit, push and pull routine, then covers branches, merge conflicts and common errors.
       </p>
-      
-      <a class="btn" 
-        href="samples/GitHub_for_Xcode_Quickstart_Guide.pdf"
-        target="_blank"
-        rel="noopener"> Open sample
-      </a>
+      <dl class="facts">
+        <dt>Audience</dt><dd>iOS and macOS developers who are new to Git</dd>
+        <dt>Type</dt><dd>How-to guide with reference tables and troubleshooting</dd>
+        <dt>Written in</dt><dd>Markdown, kept in Git, published with GitHub Pages and Jekyll; PDF exported from the same source</dd>
+        <dt>Checked against</dt><dd>Apple's Xcode source control documentation and GitHub's documentation</dd>
+      </dl>
+      <a class="btn" href="xcode-git-guide/">Read the guide</a>
+      <a class="btn" href="samples/Use_Git_and_GitHub_with_Xcode.pdf" target="_blank" rel="noopener">Download PDF</a>
+      <a class="btn" href="https://github.com/KhairulHafis/technicalWriter/blob/main/writing/xcode-git-guide.md" target="_blank" rel="noopener">View Markdown source</a>
+    </section>
 
-    </div>
-
-    <div class="item">
+    <section class="card">
       <h2>TikTok Shop voucher flow case study</h2>
-      <p class="meta">
-        Content and UX case study for the voucher screen and payment flow in TikTok Shop.
+      <p>
+        A content and UX case study of the voucher screen and payment flow in TikTok Shop.
       </p>
+      <dl class="facts">
+        <dt>Type</dt><dd>Content design case study</dd>
+        <dt>Built in</dt><dd>Figma</dd>
+      </dl>
       <a class="btn" href="https://bunch-wild-27595155.figma.site/" target="_blank" rel="noopener">Open case study</a>
-    </div>
+    </section>
+
+    <div class="footer">Last updated: December 2026</div>
   </main>
 </body>
 </html>

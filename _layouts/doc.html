@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{{ page.title }} | Khairul Hafis</title>
+  <meta name="description" content="{{ page.description | default: site.description }}" />
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}" />
+  <link rel="stylesheet" href="{{ '/assets/css/syntax.css' | relative_url }}" />
+</head>
+
+<body>
+  <main class="wrap narrow doc">
+    <div class="nav no-print">
+      <a class="btn" href="{{ '/writing/' | relative_url }}">Back to writing samples</a>
+      {% if page.pdf %}<a class="btn" href="{{ page.pdf | relative_url }}">Download PDF</a>{% endif %}
+    </div>
+
+    <h1>{{ page.title }}</h1>
+    {% if page.byline %}<p class="doc-meta">{{ page.byline }}</p>{% endif %}
+
+    {{ content }}
+
+    <div class="footer">Written by Muhammad Khairul Hafis Bin Hussain. Last updated {{ page.last_updated }}.</div>
+  </main>
+</body>
+</html>
