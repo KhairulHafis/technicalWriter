@@ -3,161 +3,227 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Muhammad Khairul Hafis Bin Hussain | Technical Writer</title>
+  <title>Muhammad Khairul Hafis Bin Hussain, technical writer</title>
   <meta name="description" content="Technical writer in Singapore with over four years of experience documenting enterprise security software and payment systems." />
+  <link rel="preload" href="assets/fonts/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="assets/css/site.css" />
 </head>
 
 <body>
-  <main class="wrap">
-    <div class="top">
-      <h1 class="name">Muhammad Khairul Hafis Bin Hussain</h1>
-    </div>
+  <main class="page">
 
-    <p class="meta">
-      Technical Writer · Singapore ·
-      <a href="mailto:KhairulHafis07@outlook.sg">KhairulHafis07@outlook.sg</a> ·
-      <a href="https://linkedin.com/in/khairulhafis07/" target="_blank" rel="noopener">LinkedIn</a> ·
-      <a href="https://github.com/KhairulHafis" target="_blank" rel="noopener">GitHub</a>
-    </p>
-
-    <div class="nav">
-      <a class="btn" href="writing/">Writing samples</a>
-      <a class="btn" href="#experience">Experience</a>
-      <a class="btn" href="#projects">Projects</a>
-      <a class="btn" href="#skills">Skills</a>
-      <a class="btn" href="#education">Education</a>
-    </div>
-
-    <div class="grid">
-      <section class="card">
-        <h2>About</h2>
-        <p>
-          I am a technical writer with over four years of experience documenting enterprise security
-          software at NextLabs and payment systems at NETS. I write task-based user guides, API
-          specifications, operating manuals and release notes, and I work from specifications, source
-          code and interviews with engineers.
-        </p>
-        <p>
-          In 2026 I completed a software engineering internship at PCS Security, where I built backend
-          features in C# and wrote the System Acceptance Test guide for the system. I am studying for a
-          part-time BSc in Information and Communication Technology at SUSS.
-        </p>
-
-        <h2>Focus areas</h2>
-        <div>
-          <span class="pill">User guides</span>
-          <span class="pill">API specifications</span>
-          <span class="pill">Operating manuals</span>
-          <span class="pill">Release notes</span>
-          <span class="pill">Test documentation</span>
-          <span class="pill">Structured authoring (DITA)</span>
-          <span class="pill">Docs-as-code</span>
-        </div>
-      </section>
-
-      <aside class="card">
-        <h2>Highlights</h2>
-        <ul>
-          <li>Owned the documentation lifecycle for more than 70 enterprise security documents across multiple product lines.</li>
-          <li>Migrated documentation repositories to Git and Bitbucket, with branching and review workflows.</li>
-          <li>Built and maintained the team's DITA topic and map templates.</li>
-          <li>Wrote a Bash script that flagged outdated steps and version numbers whenever guides were updated.</li>
+    <header class="masthead row">
+      <div class="main">
+        <h1>Muhammad Khairul Hafis Bin Hussain</h1>
+        <p class="role">Technical writer in Singapore</p>
+        <ul class="contact">
+          <li><a href="mailto:KhairulHafis07@outlook.sg">KhairulHafis07@outlook.sg</a></li>
+          <li><a href="https://linkedin.com/in/khairulhafis07/">LinkedIn</a></li>
+          <li><a href="https://github.com/KhairulHafis">GitHub</a></li>
         </ul>
 
-        <h2>Award</h2>
-        <p>SPOT Award, NextLabs International, 2024.</p>
-      </aside>
-    </div>
+        <div class="intro">
+          <p>
+            I write documentation for software that people depend on: enterprise security
+            products at NextLabs, and payment systems at NETS. That means user guides, API
+            specifications, operating manuals and release notes, written from specifications,
+            source code and conversations with the engineers who built the system.
+          </p>
+          <p>
+            In 2026 I spent six months as a software engineering intern at PCS Security, and I am
+            finishing a part-time degree in Information and Communication Technology at SUSS.
+          </p>
+        </div>
+      </div>
+    </header>
 
-    <section class="card" id="experience">
-      <h2>Experience</h2>
+    <section id="writing" aria-labelledby="writing-heading">
+      <div class="row"><h2 class="main" id="writing-heading">Writing samples</h2></div>
 
-      <h3>Associate Engineer, Software Engineering (Internship)</h3>
-      <p class="meta">PCS Security · May 2026 to October 2026</p>
-      <ul>
-        <li>Wrote the System Acceptance Test guide for an internal Visitor Management System (VMS): 44 test cases across four subsystems, 13 troubleshooting checks and a deployment chapter. Took it through three rounds of stakeholder review.</li>
-        <li>Scanned 11 container images and presented a vulnerability (CVE) analysis comparing three image sources. The department adopted Chainguard images on the recommendation.</li>
-        <li>Built create, read and delete endpoints across two database schemas for the VMS in C# and ASP.NET, with T-SQL stored procedures, and tested them in Swagger UI.</li>
-      </ul>
+      <article class="entry row">
+        <p class="note">How-to guide</p>
+        <div class="main">
+          <h3><a href="writing/xcode-git-guide/">Use Git and GitHub with Xcode</a></h3>
+          <p class="where">For iOS and macOS developers who are new to Git</p>
+          <p>
+            Takes a developer from an Xcode project with no version control to a daily commit,
+            push and pull routine, then covers branches, merge conflicts and common errors. Written
+            in Markdown and checked against Apple's and GitHub's documentation.
+          </p>
+          <p class="links">
+            <a href="writing/xcode-git-guide/">Read the guide</a>
+            <a href="writing/samples/Use_Git_and_GitHub_with_Xcode.pdf">Download the PDF</a>
+          </p>
+        </div>
+      </article>
 
-      <h3>Technical Writer (Contract)</h3>
-      <p class="meta">NETS (Network for Electronic Transfers) · August 2025 to December 2025</p>
-      <ul>
-        <li>Drafted and updated API specifications for payment systems, checking field definitions, error handling and sample payloads against the engineering implementations.</li>
-        <li>Wrote and maintained Simulator Manuals and Batch Operating Manuals for internal teams and external merchants.</li>
-        <li>Produced process flows and system diagrams covering payment journeys, exception handling and operational workflows.</li>
-        <li>Worked with engineering, product, operations and compliance teams to verify system behaviour before each release.</li>
-      </ul>
+      <article class="entry row">
+        <p class="note">Repository wiki</p>
+        <div class="main">
+          <h3><a href="https://github.com/KhairulHafis/MynaV/blob/main/docs/MYNAV_WIKI.md">MynaV wiki</a></h3>
+          <p class="where">For developers and investigators using MynaV</p>
+          <p>
+            The documentation for MynaV, a missing-person direction-analysis system that my team
+            of four built for the TechGo! Hackathon in 2026. Eleven linked Markdown pages cover the
+            product, architecture, operator workflows, a full HTTP API reference, the data contract
+            between services, testing and troubleshooting. A check in the build refuses code changes
+            that arrive without a matching wiki update, so the docs stay in step with the code.
+          </p>
+          <p class="links">
+            <a href="https://github.com/KhairulHafis/MynaV/blob/main/docs/MYNAV_WIKI.md">Read the wiki</a>
+            <a href="https://github.com/KhairulHafis/MynaV/blob/main/docs/wiki/06-http-api-reference.md">Go to the API reference</a>
+          </p>
+        </div>
+      </article>
 
-      <h3>Information Developer (promoted from Trainee)</h3>
-      <p class="meta">NextLabs International · August 2021 to July 2025</p>
-      <ul>
-        <li>Owned the full documentation lifecycle for more than 70 enterprise security documents across multiple product lines.</li>
-        <li>Modularised content with DITA and Oxygen XML for reuse across products, and maintained the team's DITA topic and map templates.</li>
-        <li>Migrated documentation repositories to Git and Bitbucket, introducing branching, version control and review workflows.</li>
-        <li>Wrote release notes across multiple product lines, drawing each change from Jira and verifying it with engineering teams.</li>
-        <li>Interviewed engineers and subject matter experts, and drafted from specifications, source code and tickets.</li>
-        <li>Reviewed documentation for ITAR-controlled technical data before release.</li>
-        <li>Trained and onboarded new writers on DITA, Oxygen XML and Git, and reviewed their work.</li>
-      </ul>
-
-      <h3>Desktop Engineer (Contract)</h3>
-      <p class="meta">NCS Group, then Infinite Computer Solutions · August 2019 to July 2020</p>
-      <ul>
-        <li>Imaged and deployed PCs and laptops, replaced faulty parts, ran firmware and BIOS updates, and worked a support ticket queue.</li>
-      </ul>
+      <article class="entry row">
+        <p class="note">Case study</p>
+        <div class="main">
+          <h3><a href="https://bunch-wild-27595155.figma.site/">TikTok Shop voucher flow</a></h3>
+          <p class="where">Content and UX case study, built in Figma</p>
+          <p>A content and UX case study of the voucher screen and payment flow in TikTok Shop.</p>
+          <p class="links">
+            <a href="https://bunch-wild-27595155.figma.site/">Open the case study</a>
+          </p>
+        </div>
+      </article>
     </section>
 
-    <section class="card" id="projects">
-      <h2>Projects</h2>
+    <section id="experience" aria-labelledby="experience-heading">
+      <div class="row"><h2 class="main" id="experience-heading">Technical writing experience</h2></div>
 
-      <h3>Tulis, documentation house style checker</h3>
-      <p class="meta">Side project · In development, not yet public</p>
-      <p>
-        A local command-line tool that learns a documentation team's house style from the Markdown
-        pages it has already shipped, and flags where a new page drifts from it. Every suggestion
-        carries evidence, such as how many pages use each spelling, with links to the real lines.
-        I conceived and lead the project, and make every product decision; AI coding agents write the
-        code under a team structure I designed. It has produced house style reports for the
-        Kubernetes documentation (1,727 pages) and the GitLab documentation (3,159 pages).
+      <article class="entry row">
+        <p class="note">August to December 2025</p>
+        <div class="main">
+          <h3>Technical Writer (Contract)</h3>
+          <p class="where">NETS (Network for Electronic Transfers), payment systems</p>
+          <ul>
+            <li>Drafted and updated API specifications for payment systems, checking field definitions, error handling and sample payloads against the engineering implementations.</li>
+            <li>Wrote and maintained Simulator Manuals and Batch Operating Manuals for internal teams and external merchants.</li>
+            <li>Produced process flows and system diagrams covering payment journeys, exception handling and operational workflows.</li>
+            <li>Standardised structure, terminology and versioning across the documentation set.</li>
+            <li>Worked with engineering, product, operations and compliance teams to verify system behaviour and deliver release-ready documentation for each release.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="entry row">
+        <p class="note">August 2021 to July 2025<br />SPOT Award, 2024</p>
+        <div class="main">
+          <h3>Information Developer, promoted from Trainee</h3>
+          <p class="where">NextLabs International, enterprise security software</p>
+          <ul>
+            <li>Owned the full documentation lifecycle for more than 70 enterprise security documents across multiple product lines.</li>
+            <li>Interviewed engineers and subject matter experts, and drafted from specifications, source code and tickets before verifying content with them.</li>
+            <li>Modularised content with DITA and Oxygen XML for reuse across products, and built and maintained the team's DITA topic and map templates.</li>
+            <li>Wrote release notes across multiple product lines, drawing each change from Jira and verifying it with engineering teams.</li>
+            <li>Aligned documentation delivery with Agile sprint cycles and product release schedules.</li>
+            <li>Migrated documentation repositories to Git and Bitbucket, introducing branching, version control and review workflows.</li>
+            <li>Wrote a Bash script that flagged outdated steps and version numbers whenever guides were updated.</li>
+            <li>Reviewed documentation for ITAR-controlled technical data before release.</li>
+            <li>Trained and onboarded new writers on DITA, Oxygen XML and Git, and mentored junior writers through peer review.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="other-experience" aria-labelledby="other-experience-heading">
+      <div class="row"><h2 class="main" id="other-experience-heading">Other experience</h2></div>
+
+      <article class="entry row">
+        <p class="note">May to October 2026</p>
+        <div class="main">
+          <h3>Associate Engineer, Software Engineering (Internship)</h3>
+          <p class="where">PCS Security</p>
+          <ul>
+            <li>Wrote the System Acceptance Test guide for an internal Visitor Management System (VMS): 44 test cases across four subsystems, 13 troubleshooting checks and a deployment chapter. Took it through three rounds of review with the reporting officer, the infrastructure team and project stakeholders, and moved it onto the company's standard template.</li>
+            <li>Scanned 11 container images, documented the trade-offs between three image sources, and presented the analysis. The department adopted Chainguard images on the recommendation.</li>
+            <li>Built backend features for the VMS in C# and ASP.NET and tested its REST endpoints in Swagger UI.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="entry row">
+        <p class="note">August 2019 to July 2020</p>
+        <div class="main">
+          <h3>Desktop Engineer (Contract)</h3>
+          <p class="where">NCS Group, then Infinite Computer Solutions</p>
+          <ul>
+            <li>Imaged and deployed PCs and laptops, replaced faulty parts, ran firmware and BIOS updates, and worked a support ticket queue.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="row"><h2 class="main" id="projects-heading">Projects</h2></div>
+
+      <article class="entry row">
+        <p class="note">In development</p>
+        <div class="main">
+          <h3>Tulis, a documentation house style checker</h3>
+          <p>
+            A local command-line tool that learns a documentation team's house style from the
+            Markdown pages it has already shipped, and flags where a new page drifts from it. Every
+            suggestion carries evidence, such as how many pages use each spelling, with links to the
+            real lines. I conceived and lead the project and make every product decision; AI coding
+            agents write the code under a team structure I designed. It has produced house style
+            reports for the Kubernetes documentation (1,727 pages) and the GitLab documentation
+            (3,159 pages). Not yet public.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-heading">
+      <div class="row"><h2 class="main" id="skills-heading">Skills</h2></div>
+      <div class="entry row">
+        <dl class="skills main">
+          <dt>Documentation</dt>
+          <dd>User guides, operating manuals, API specifications, release notes, test documentation, process flows and system diagrams, information architecture</dd>
+          <dt>Authoring and publishing</dt>
+          <dd>Markdown, DITA XML, Oxygen XML, Adobe FrameMaker, GitHub Pages, SharePoint, Microsoft Word</dd>
+          <dt>Collaboration and version control</dt>
+          <dd>Git, GitHub, Bitbucket, Jira, Confluence, Microsoft Visio, Draw.io</dd>
+          <dt>Technical</dt>
+          <dd>C#, Python, Bash, PowerShell, SQL, REST APIs, Swagger UI, Docker, Nginx</dd>
+          <dt>Standards</dt>
+          <dd>Microsoft Writing Style Guide, modular documentation and content reuse, ITAR export control review</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="education" aria-labelledby="education-heading">
+      <div class="row"><h2 class="main" id="education-heading">Education</h2></div>
+
+      <article class="entry row">
+        <p class="note">July 2022 to July 2028, expected</p>
+        <div class="main">
+          <h3>Bachelor of Science in Information and Communication Technology</h3>
+          <p class="where">Singapore University of Social Sciences, part-time</p>
+          <p>
+            Relevant coursework: Software Engineering and DevOps, Information Security,
+            Object-Oriented Programming, Web Application Development, Database Management Systems,
+            Computer Networking, Operating Systems, Cloud Computing.
+          </p>
+        </div>
+      </article>
+
+      <article class="entry row">
+        <p class="note">2017</p>
+        <div class="main">
+          <h3>Diploma in Game Design</h3>
+          <p class="where">Republic Polytechnic</p>
+        </div>
+      </article>
+    </section>
+
+    <footer class="footer row">
+      <p class="main">
+        Last updated December 2026. This site is written in HTML and Markdown and published with
+        GitHub Pages. <a href="https://github.com/KhairulHafis/technicalWriter">View the source</a>.
       </p>
-
-      <h3>This portfolio</h3>
-      <p class="meta"><a href="https://github.com/KhairulHafis/technicalWriter" target="_blank" rel="noopener">Source on GitHub</a></p>
-      <p>
-        Written in HTML and Markdown, kept in Git, and published with GitHub Pages and Jekyll. The
-        Xcode guide is a Markdown file in the repository, with a PDF exported from the same source.
-      </p>
-    </section>
-
-    <section class="card" id="skills">
-      <h2>Skills</h2>
-      <ul>
-        <li><strong>Documentation</strong> · User guides, operating manuals, API specifications, release notes, test documentation, process flows and system diagrams, information architecture</li>
-        <li><strong>Authoring and publishing</strong> · Markdown, DITA XML, Oxygen XML, Adobe FrameMaker, GitHub Pages, SharePoint, Microsoft Word</li>
-        <li><strong>Collaboration and version control</strong> · Git, GitHub, Bitbucket, Jira, Confluence, Microsoft Visio, Draw.io</li>
-        <li><strong>Technical</strong> · C#, Python, Bash, PowerShell, SQL, REST APIs, Swagger UI, Docker, Nginx</li>
-        <li><strong>Standards</strong> · Microsoft Writing Style Guide, modular documentation and content reuse, ITAR export control review</li>
-      </ul>
-    </section>
-
-    <section class="card" id="education">
-      <h2>Education</h2>
-
-      <h3>Bachelor of Science in Information and Communication Technology</h3>
-      <p class="meta">Singapore University of Social Sciences · Part-time · July 2022 to July 2028 (expected)</p>
-      <p class="muted">
-        Relevant coursework: Software Engineering and DevOps, Information Security, Object-Oriented
-        Programming, Web Application Development, Database Management Systems, Computer Networking,
-        Operating Systems, Cloud Computing.
-      </p>
-
-      <h3>Diploma in Game Design</h3>
-      <p class="meta">Republic Polytechnic · 2017</p>
-    </section>
-
-    <div class="footer">Last updated: December 2026</div>
+    </footer>
   </main>
 </body>
 </html>
