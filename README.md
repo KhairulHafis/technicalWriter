@@ -14,6 +14,7 @@ Source for the technical writing portfolio of Muhammad Khairul Hafis Bin Hussain
 | `writing/samples/` | PDF exports of the writing samples |
 | `_layouts/doc.html` | Page template for Markdown documents |
 | `assets/css/` | Shared styles for every page, plus code highlighting |
+| `assets/fonts/` | Literata and Public Sans, hosted with the site (SIL Open Font License) |
 
 ## How the site is built
 

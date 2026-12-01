@@ -3,50 +3,79 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Writing samples | Khairul Hafis</title>
+  <title>Writing samples, Khairul Hafis</title>
   <meta name="description" content="Writing samples by Khairul Hafis, technical writer in Singapore." />
+  <link rel="preload" href="../assets/fonts/literata-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../assets/css/site.css" />
 </head>
 
 <body>
-  <main class="wrap">
-    <a class="btn" href="../">Back to home</a>
+  <main class="page">
+    <header class="masthead row">
+      <div class="main">
+        <p class="backlink"><a href="../">Khairul Hafis, technical writer</a></p>
+        <h1>Writing samples</h1>
+        <p class="role">Each sample notes who it was written for and how it was made.</p>
+      </div>
+    </header>
 
-    <h1>Writing samples</h1>
-    <p class="meta">
-      Each sample lists its audience, format and the tools used to write it.
-    </p>
+    <article class="entry row">
+      <p class="note">How-to guide</p>
+      <div class="main">
+        <h2 class="title"><a href="xcode-git-guide/">Use Git and GitHub with Xcode</a></h2>
+        <p class="where">For iOS and macOS developers who are new to Git</p>
+        <p>
+          Takes a developer from an Xcode project with no version control to a daily commit, push
+          and pull routine, then covers branches, merge conflicts and common errors. Written in
+          Markdown, kept in Git and published with GitHub Pages; the PDF is exported from the same
+          page. Checked against Apple's Xcode documentation and GitHub's documentation.
+        </p>
+        <p class="links">
+          <a href="xcode-git-guide/">Read the guide</a>
+          <a href="samples/Use_Git_and_GitHub_with_Xcode.pdf">Download the PDF</a>
+          <a href="https://github.com/KhairulHafis/technicalWriter/blob/main/writing/xcode-git-guide.md">View the Markdown source</a>
+        </p>
+      </div>
+    </article>
 
-    <section class="card">
-      <h2>Use Git and GitHub with Xcode</h2>
-      <p>
-        A task-based guide that takes a developer from an Xcode project with no version control to a
-        daily commit, push and pull routine, then covers branches, merge conflicts and common errors.
-      </p>
-      <dl class="facts">
-        <dt>Audience</dt><dd>iOS and macOS developers who are new to Git</dd>
-        <dt>Type</dt><dd>How-to guide with reference tables and troubleshooting</dd>
-        <dt>Written in</dt><dd>Markdown, kept in Git, published with GitHub Pages and Jekyll; PDF exported from the same source</dd>
-        <dt>Checked against</dt><dd>Apple's Xcode source control documentation and GitHub's documentation</dd>
-      </dl>
-      <a class="btn" href="xcode-git-guide/">Read the guide</a>
-      <a class="btn" href="samples/Use_Git_and_GitHub_with_Xcode.pdf" target="_blank" rel="noopener">Download PDF</a>
-      <a class="btn" href="https://github.com/KhairulHafis/technicalWriter/blob/main/writing/xcode-git-guide.md" target="_blank" rel="noopener">View Markdown source</a>
-    </section>
+    <article class="entry row">
+      <p class="note">Repository wiki</p>
+      <div class="main">
+        <h2 class="title"><a href="https://github.com/KhairulHafis/MynaV/blob/main/docs/MYNAV_WIKI.md">MynaV wiki</a></h2>
+        <p class="where">For developers and investigators using MynaV</p>
+        <p>
+          The documentation for MynaV, a missing-person direction-analysis system that my team of
+          four built for the TechGo! Hackathon in 2026. I designed and built the full-stack
+          application; a teammate built the detection model.
+        </p>
+        <p>
+          Eleven linked Markdown pages cover the product, architecture, operator workflows, a full
+          HTTP API reference, the data contract between services, configuration and testing, and
+          troubleshooting. A check in the build refuses code changes that arrive without a matching
+          wiki update, so the documentation stays in step with the code.
+        </p>
+        <p class="links">
+          <a href="https://github.com/KhairulHafis/MynaV/blob/main/docs/MYNAV_WIKI.md">Read the wiki</a>
+          <a href="https://github.com/KhairulHafis/MynaV/blob/main/docs/wiki/06-http-api-reference.md">Go to the API reference</a>
+        </p>
+      </div>
+    </article>
 
-    <section class="card">
-      <h2>TikTok Shop voucher flow case study</h2>
-      <p>
-        A content and UX case study of the voucher screen and payment flow in TikTok Shop.
-      </p>
-      <dl class="facts">
-        <dt>Type</dt><dd>Content design case study</dd>
-        <dt>Built in</dt><dd>Figma</dd>
-      </dl>
-      <a class="btn" href="https://bunch-wild-27595155.figma.site/" target="_blank" rel="noopener">Open case study</a>
-    </section>
+    <article class="entry row">
+      <p class="note">Case study</p>
+      <div class="main">
+        <h2 class="title"><a href="https://bunch-wild-27595155.figma.site/">TikTok Shop voucher flow</a></h2>
+        <p class="where">Content and UX case study, built in Figma</p>
+        <p>A content and UX case study of the voucher screen and payment flow in TikTok Shop.</p>
+        <p class="links">
+          <a href="https://bunch-wild-27595155.figma.site/">Open the case study</a>
+        </p>
+      </div>
+    </article>
 
-    <div class="footer">Last updated: December 2026</div>
+    <footer class="footer row">
+      <p class="main">Last updated December 2026.</p>
+    </footer>
   </main>
 </body>
 </html>
