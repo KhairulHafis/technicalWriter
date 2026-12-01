@@ -1,0 +1,14 @@
+title: Muhammad Khairul Hafis Bin Hussain
+description: Technical writing portfolio of Khairul Hafis, Singapore.
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+  toc_levels: 2..2
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
